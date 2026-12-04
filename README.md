@@ -61,9 +61,9 @@ Practical, zero-bloat DevSecOps, Web3 security, multi-chain wallet intelligence,
 | **WalletLens, TokenGuard & BrandGuard** | Free + Pro (`$35` Bundle) | [`youthmy11-ai.github.io`](https://youthmy11-ai.github.io/walletcheck.html) | Browser 6-chain wallet/Safe/EIP-7702 inspector, EVM/Solana token risk scanner & 8-TLD brand readiness matrix |
 | **CryptoBill Forge** | Free + Pro (`$15`) | [`cryptobill.html`](https://youthmy11-ai.github.io/cryptobill.html) | Privacy-first browser invoice & payment link builder (zero server tracking) |
 
-### Native Android Games & Offline Utilities (`Lucci Digital Studio` · 16 KB Page-Size Ready)
+### Native Android Games & Offline Utilities (`Lucci Digital Studio` · 12 Signed Apps · 16 KB Page-Size Ready)
 - **[Vela Mini Games — Free 14-Day Google Play Closed Playtest & Instant HTML5 Arcade](https://youthmy11-ai.github.io/vela-playtest/)** (`com.vela.arcade` · `Android 8.0+` · `8.8 MB`): Play *Rhythm Ring*, *Bloom Grid*, and *Star Drift* right in your browser, then claim a **1-Tap Google Play Invite Code** (pre-filled in Play Store, zero email required) to help us complete our 14-day Android closed beta!
-- **[Lucci Digital Studio — Full 11-App Android Showcase & Tidal Strategy Demo](https://youthmy11-ai.github.io/android-studio/)**: Explore *KnotPop Game*, *Prism Logic Games* (86 puzzles), *Merry Motion Games* (6-in-1), *Lucci PaperKit* (offline PDF redaction & OCR), *Lucci PhotoKit*, *JobPocket*, *Tidal Workshop*, *Glimpollen*, *Daylarder*, and *TamChuan* ([Privacy & Support Directory](https://youthmy11-ai.github.io/privacy/)).
+- **[Lucci Digital Studio — Full 12-App Android Showcase, Arcade Hall & Puzzle Lab](https://youthmy11-ai.github.io/android-studio/)**: Explore *Daily Tiles (Ô Vui)*, *KnotPop Game*, *Prism Logic Games* (86 puzzles), *Merry Motion Games* (6-in-1), *Lucci PaperKit* (offline PDF redaction & OCR), *Lucci PhotoKit*, *JobPocket*, *Tidal Workshop*, *Glimpollen*, *Daylarder*, and *TamChuan* — plus instant browser demos in **[Arcade Hall](https://youthmy11-ai.github.io/android-studio/arcade-hall.html)** & **[Puzzle Lab](https://youthmy11-ai.github.io/android-studio/puzzle-lab.html)** ([Privacy & Support Directory](https://youthmy11-ai.github.io/privacy/)).
 
 ### Support, AI Discovery & Licensing
 - Website & Checkout: https://youthmy11-ai.github.io/#pricing
